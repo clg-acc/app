@@ -60,6 +60,7 @@ const User = mongoose.model('User', userSchema);
 // In Mongoose, enum (Enumeration) restricts a field to predefined allowed values.
 
 // Student model (originally models/Student.js)
+const mongoose = require('mongoose');
 const studentSchema = new mongoose.Schema({
     usn: {
         type: String,
