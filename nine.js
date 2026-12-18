@@ -28,7 +28,7 @@ const passport = require('passport');
 const LocalStrategy = require('passport-local').Strategy;
 const session = require('express-session');
 const bcrypt = require('bcrypt');
-
+const User = require('./models/User');
 const app = express();
 
 app.use(express.urlencoded({ extended: false }));
