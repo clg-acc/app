@@ -145,6 +145,15 @@ function authorize(...allowedRoles) {
 STEP 7: Implement Express Routes
 (originally app.js)
 */
+const express = require('express');
+const mongoose = require('mongoose');
+const session = require('express-session');
+const passport = require('passport');
+const bcrypt = require('bcrypt');
+
+const User = require('./models/User');
+const Student = require('./models/Student');
+const authorize = require('./middleware/authorize');
 
 const app = express();
 
