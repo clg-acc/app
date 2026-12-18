@@ -142,6 +142,9 @@ function authorize(...allowedRoles) {
     };
 }
 
+module.exports = authorize;
+
+
 /*
 STEP 7: Implement Express Routes
 (originally app.js)
